@@ -1,0 +1,5 @@
+{
+  "name": "Catan Strategist",
+  "description": "A dashboard to analyze your Catan game state and provide winning recommendations using AI.",
+  "requestFramePermissions": ["camera"]
+}
